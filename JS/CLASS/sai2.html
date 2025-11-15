@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>JS</h1>
+    
+    <h1>DOM-DOCUMENT OBJECT MODEL--DOM</h1>
+        <p class="c">TEKS ACADEMY</p>
+    <p class="c1">FULL-STACK-PYTHON</p>
+    <p class="c">FULL-STACK-JAVA</p>
+    <p class="c">DATA-SCIENCE</p>
+    <p class="c3">AWS-DEVOPS</p>
+    <script>
+      let d=  document.getElementsByClassName('c');
+        d[2].style.backgroundColor='red';
+        d[1].innerHTML='SPRINGBOOT HIBERNATE';
+        d[1].style.fontFamily='cursive';
+         d[1].style.color='indigo';
+          d[1].childNodes='cursive';
+        console.log()
+        document
+
+         let d1=  document.getElementsByTagName('p');
+        d1[0].style.backgroundColor='red';
+d1[0].addEventListener('')
+
+    </script>
+
+
+
+
+
+    <h1>EVENT HANDLERS-</h1>
+    <p id="b1"   ondblclick="document.getElementById('b1').style.color='violet'">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime non consequatur aperiam, cumque obcaecati aut officia eos? Magni rerum, atque quae repudiandae odit distinctio perspiciatis labore corporis nulla quis optio?</p>
+    <p  onmouseover="document.getElementById('b0').style.fontSize='30px'"   onmouseout="document.getElementById('b0').style.fontFamily='cursive'"  onmouseup="document.getElementById('b0').style.display='block'"   onmousedown="document.getElementById('b0').style.display='none'"  id="b0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, a dolorem hic veniam eaque harum at necessitatibus, dignissimos nam, maiores minima cumque debitis perferendis. Nesciunt dignissimos libero deserunt architecto nostrum!</p>
+    <button onclick="document.getElementById('b0').style.backgroundColor='green'">CLICK</button>
+        <button onclick="document.getElementById('b0').style.backgroundColor='green'">CLICK</button>
+
+         <button ondblclick="document.getElementById('b0').style.color='violet'">CLICK</button>
+
+          <button onclick="document.getElementById('b0').style.backgroundColor='green'">CLICK</button>
+
+          <button onclick="document.getElementById('b0').style.backgroundColor='green'">CLICK</button>
+
+
+    <script>
+      //  document.getElementById('b0').innerHTML='TEKS ACADEMY';
+    </script>
+
+
+
+
+    
+    <h1>ARRAY-ITERION</h1>
+      <h2 id="a11"></h2>
+    <h2 id="a11"></h2>
+    <h2 id="a12"></h2>
+    <h2 id="a13"></h2>
+    <h2 id="a14"></h2>
+    <h2 id="a15"></h2>
+    <h2 id="a16"></h2>
+    <h2 id="a17"></h2>
+    <h2 id="a18"></h2>
+    <h2 id="a19"></h2>
+    <h2 id="a20"></h2>
+
+
+
+
+
+
+
+
+
+<button onclick="window.alert('You are registered successfully! Thank You Hvae  Nice Day')">submit</button>
+
+
+
+
+<h1>BOM-BROWSER OBJECT MODEL</h1>
+<i id="b2"></i>
+    <script>
+      
+
+        setTimeout(() => {
+       // document.write(233443*232)   
+    console.log(3245*3234)
+        }, 3000);
+    
+    document.getElementById('a15').innerHTML='BOM :<br>'+window;
+   
+
+    </script>
+
+
+
+    <h2 id="a"></h2>
+    <h2 id="a1"></h2>
+    <h2 id="a2"></h2>
+    <h2 id="a3"></h2>
+    <h2 id="a4"></h2>
+    <h2 id="a5"></h2>
+    <h2 id="a6"></h2>BOM-BROWSER 
+    <h2 id="a7"></h2>
+    <h2 id="a8"></h2>
+    <h2 id="a9"></h2>
+    <h2 id="a10"></h2>
+    <script>
+        //
+
+        
+
+      
+
+
+
+
+
+
+        function Emp(nm,eid,esal,enumb) {
+            this.nm=nm
+            this.eid=eid
+            this.esal=esal
+            this.enumb=enumb
+            this.eidnm=function(){
+                return this.nm+this.eid
+            }
+            
+        }
+        Emp.prototype.branch='Hyderabad'
+        const emp1=new Emp('KIRAN',56,9876,987654456);
+         const emp2=new Emp('Kumar',56,9876,987654456)
+          const emp3=new Emp('ravi',56,9876,987654456)
+           const emp4=new Emp('ramu',56,9876,987654456)
+           emp1.place='hyderabad'
+        const obj={
+            'name':'kumar',
+            'lnm':'rao',
+            'course':'FSP',
+            'fullnm':function (){
+                return this.name+' '+this.lnm
+            }
+            
+        }
+
+let {name:finm}=obj
+
+
+        obj.id=7676
+
+        document.getElementById('a16').innerHTML=emp1.place;
+
+
+
+
+        const mp=[
+            {name:'raj kumar',marks:18},
+             {name:'rahul',marks:97},
+              {name:'vikas',marks:37},
+              { name:'prashanth',marks:67},
+               {name:'prameela',marks:83},
+               {name:'sunil',marks:30}
+        ];
+        /*
+        function f5({marks}){
+            return marks>40?'You are passed':'you are failed'
+ 
+        }
+        const res=Map.groupBy(mp,f5)
+
+        let itr9='The results are passed students<br>';
+        for (let x of res.get('You are passed')){
+            itr9+=x.name+" "+x.marks+"<br>"
+        }
+
+ for (let x of res.get('you are failed')){
+            itr9+=x.name+" "+x.marks+"<br>"
+        }
+
+document.getElementById('a17').innerHTML=itr9;
+
+*/
+
+
+        const mp2=new Map()
+        mp2.set('sushmitha',4356)
+      //  let mp1=mp.get('rahul')
+
+        let itr7="";
+        mp.forEach(function(value,key){
+            itr7+=key+'='+value+"<br>"
+        })
+        let itr8=""
+        for (const x of mp.values()){
+            itr8+=x+"<br>";
+        }
+
+let s='sAicgwdhjhlfsdkhdlhiglhfdlhgaaaaaaa65666'
+/*
+//idguws
+i-neglect 
+|-or
+g-global
+d-digit
+s--match spaces
+w-word
+x*
+x(n)---number of 
+
+
+*/
+
+        document.getElementById('a18').innerHTML=s.match(/6/igd);
+
+   const st1=new Set()
+   st1.add(76)
+   st1.add(76)
+   st1.add(8)
+   st1.add(79)
+    
+   st1.add(76)
+
+       const st=new Set(["sai",'kiran','kumar',54,65,76])
+       const st2=new Set(['sai',5,87,90,'kiran',89])
+       const st3=st.union(st2)
+
+       let itr6="";
+       for (const x of st3){
+        itr6+=x+","
+       }
+
+            document.getElementById('a19').innerHTML=itr6;
+
+
+       let itr5=st.keys();
+       let itr4="";
+       for(const x of itr5){
+        itr4+=x +"<br>"
+       }
+             document.getElementById('a20').innerHTML=itr4
+       
+
+       document.getElementById('a').innerHTML=st instanceof Set;
+       
+
+        const a13=new Int8Array(210);
+           document.getElementById('a1').innerHTML='Array'+a13+"<br> byte conversion:"+a13.BYTES_PER_ELEMENT;
+        
+
+        const a10=[1,2,7,76,76,54,5]
+        let g,h,rest;
+        [g,h, ...rest]=a10;
+           document.getElementById('a2').innerHTML=rest;
+        
+
+        
+        const a11=[28,287,90,25,67]
+
+        const a12=[...a10,...a11]
+           document.getElementById('a3').innerHTML=a12;
+        
+        const a8=['monday','tuesday','thursday','saturday']
+        const a9=a8.with(2,'wednesday')
+           document.getElementById('a4').innerHTML=a9;
+        
+
+        const a6=['ramesh','suresh','ramu','somu']
+        const a7=a6.entries()
+        let itr1='';
+        for(let x of a7){
+            itr1+=x+"<br>";
+
+        }
+           document.getElementById('a5').innerHTML=itr1;
+        
+        const a4='Teks aAcademy';
+       const a5= Array.from(a4+'full stack');
+           document.getElementById('a6').innerHTML=a5;
+        
+        const a1=[76,4,9,4,87,65,34]
+        const a3=a1.some(f5)
+        function f5(value,index,array) {
+            return value<3
+            
+        }
+           document.getElementById('a7').innerHTML=a3;
+        
+        const a2=a1.flatMap((x)=>x*3)
+     
+        function f2(a,b) {
+            return a*b
+            
+        }
+        //arrow function varnm=()=>exprsss
+        let b= (a,b)=>a*b
+      document.getElementById('a10').innerHTML=f2(6,7);
+          document.getElementById('a9').innerHTML=b(6,9);
+       
+
+        const a=[3,65,9,7,3,8,45,33,23]
+        let itr='';
+        a.map(f3)
+        function f3(value,index,array) {
+        itr += value**2+"  --";
+            
+        }
+           document.getElementById('a8').innerHTML=itr;
+       
+
+
+    </script>
+</body>
+</html>

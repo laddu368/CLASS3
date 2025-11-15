@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>DOM</h1>
+     <div id="d1">
+<p id="a">TEKS ACADEMY</p>
+
+        <p id="p2">WELCOME TO TEKS ACADEMY</p>
+        <p id="p4">DATA DATA-SCIENCE</p>
+     </div>
+
+    
+    <p id="p3">FULL-STACK-JAVA</p>
+    <p class="p1">FULL-STACK-PYTHON-1</p>
+     <p class="p1">FULL-STACK-PYTHON-2</p> <p class="p1">FULL-STACK-PYTHON-3</p>
+    <p>FULL-STACK-DEVELOPERS</p>
+   <p id="a1"></p>
+
+    <script>
+      
+
+const q=document.querySelectorAll('p.p1');
+document.getElementById('a1').innerHTML=q[2].innerHTML;
+
+
+
+
+    const ele=document.getElementById('d1');
+
+        const p1=document.createElement('h1');
+        const txt1=document.createTextNode('This new replaced text');
+        ele.appendChild(txt1);
+
+        const txt=document.createTextNode('THIS WAS CREATED WIH JS');
+          const ele4=document.getElementById('p4');
+        p1.appendChild(txt);
+
+  
+
+ele.replaceChild(ele,ele4)
+
+
+    const ele1=document.getElementById('a');
+    ele.insertBefore(p1,ele1);
+const ele3=document.getElementById('p3');
+ele3.remove();
+
+    </script>
+</body>
+</html>
